@@ -1,0 +1,7 @@
+services:
+  explorer:
+    build: .
+    image: icm-rnd-explorer:latest
+    volumes:
+      - ./output:/app/output
+    command: ["--mode", "all", "--episodes", "500", "--output", "/app/output"]
